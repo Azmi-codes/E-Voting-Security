@@ -1,0 +1,33 @@
+{
+  "config": {
+    "n_voters": 5000,
+    "duration_minutes": 180,
+    "seed": 42,
+    "base_arrival_rate": 20.0,
+    "peak_multiplier": 2.5,
+    "mfa_sms_mean_ms": 900,
+    "mfa_sms_std_ms": 250,
+    "biometric_mean_ms": 450,
+    "biometric_std_ms": 140,
+    "rbac_check_mean_ms": 30,
+    "rbac_check_std_ms": 10,
+    "encrypt_mean_ms": 80,
+    "encrypt_std_ms": 25,
+    "decrypt_mean_ms": 55,
+    "decrypt_std_ms": 18,
+    "base_auth_fail_prob": 0.02,
+    "base_submit_fail_prob": 0.01,
+    "replay_attack_prob": 0.005,
+    "mitm_attempt_prob": 0.003,
+    "ddos_start_minute": 60,
+    "ddos_end_minute": 95,
+    "ddos_packets_per_sec_mean": 25000,
+    "ddos_packets_per_sec_std": 7000,
+    "waf_block_rate": 0.92
+  },
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.0.6",
+  "matplotlib_version": "3.11.2",
+  "data_type": "synthetic",
+  "start_time": "2026-01-20T09:00:00"
+}
